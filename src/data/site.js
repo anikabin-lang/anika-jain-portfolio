@@ -90,7 +90,7 @@ export const projects = [
     emphasis: "construction & demolition waste.",
     summary:
       "AI segmentation of debris loads from photos and video, using a DINOv2 backbone with a small trained head. What the AI suggests and what a person decides are kept as separate audit records, with tenant isolation enforced by PostgreSQL row-level security.",
-    detail: "PromptWars × Vantex AI · 1st place",
+    detail: "PromptWars × Vantix AI · 1st place",
     stack: ["Python", "PyTorch", "DINOv2", "FastAPI", "PostgreSQL", "React", "TypeScript"],
     mark: { text: "CORE", cut: "fine" },
     plate: "cobalt",
@@ -202,9 +202,9 @@ export const skills = [
 export const awards = [
   {
     tag: "Winner · 1st position",
-    title: "PromptWars × Vantex AI",
-    text: "First position with CORE, winning a ₹10,000 cash prize.",
-    meta: ["Cash prize ₹10,000", "Project: CORE"],
+    title: "PromptWars × Vantix AI",
+    text: "First place out of 95 AI project submissions (173 registrations) with CORE, scoring 96.33 after the jury reviewed the code, tests and live app. Won a ₹10,000 cash prize.",
+    meta: ["December 2026", "Score 96.33", "Project: CORE"],
   },
   {
     tag: "Winner · 1st position",
