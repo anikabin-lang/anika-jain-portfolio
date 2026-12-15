@@ -69,16 +69,18 @@ export function Record() {
                 <p data-words="" className="record__meta">
                   {a.meta.join(" · ")}
                 </p>
-                <a
-                  data-words=""
-                  className="record__cta"
-                  href={a.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${a.title} certificate (opens in a new tab)`}
-                >
-                  View certificate <span aria-hidden="true">↗</span>
-                </a>
+                {a.href && (
+                  <a
+                    data-words=""
+                    className="record__cta"
+                    href={a.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${a.title} certificate (opens in a new tab)`}
+                  >
+                    View certificate <span aria-hidden="true">↗</span>
+                  </a>
+                )}
               </li>
             ))}
           </ul>

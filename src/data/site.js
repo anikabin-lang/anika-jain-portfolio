@@ -83,19 +83,22 @@ export const projects = [
     ],
   },
   {
-    name: "DRISHTI",
-    category: "Network threat intelligence",
+    name: "CORE",
+    category: "Construction waste intelligence",
     year: "2026 – Present",
-    line: "Real-time threat intelligence across",
-    emphasis: "8.85M network flows.",
+    line: "Material intelligence for",
+    emphasis: "construction & demolition waste.",
     summary:
-      "An ML ensemble that detects cyber threats, with dynamic feature extraction, risk scoring, explainable evidence graphs and real-time human-in-the-loop alerts.",
-    detail: "IBM National Hackathon · Finalist",
-    stack: ["Python", "scikit-learn", "XGBoost", "LightGBM", "CatBoost", "Pandas", "NumPy"],
-    mark: { text: "DRISHTI", cut: "fine" },
+      "AI segmentation of debris loads from photos and video, using a DINOv2 backbone with a small trained head. What the AI suggests and what a person decides are kept as separate audit records, with tenant isolation enforced by PostgreSQL row-level security.",
+    detail: "PromptWars × Vantex AI · 1st place",
+    stack: ["Python", "PyTorch", "DINOv2", "FastAPI", "PostgreSQL", "React", "TypeScript"],
+    mark: { text: "CORE", cut: "fine" },
     plate: "cobalt",
     light: "soft",
-    links: [{ label: "GitHub", href: "https://github.com/anikabin-lang/DRISHTI.git", primary: true }],
+    links: [
+      { label: "Live demo", href: "https://core-app-omega-three.vercel.app", primary: true },
+      { label: "GitHub", href: "https://github.com/anikabin-lang/CORE.git" },
+    ],
   },
   {
     name: "BACK2U",
@@ -199,10 +202,22 @@ export const skills = [
 export const awards = [
   {
     tag: "Winner · 1st position",
+    title: "PromptWars × Vantex AI",
+    text: "First position with CORE, winning a ₹10,000 cash prize.",
+    meta: ["Cash prize ₹10,000", "Project: CORE"],
+  },
+  {
+    tag: "Winner · 1st position",
     title: "Viksit Bharat Conclave 2026",
     text: "First position in the Parampara to Prototype — Design Hackathon, organised by SRM University Delhi-NCR, with Jaldrishti.",
     meta: ["8 October 2026", "Team of 4", "Project: Jaldrishti"],
     href: "https://drive.google.com/file/d/1Hm_xB7pdh8Igu9q5kPfeUDMWKT6287Sv/view",
+  },
+  {
+    tag: "Top 8 finalist",
+    title: "Hacktober HackDays 2026 by SheBuilds",
+    text: "Reached the top 8 at the grand finale, held at PW Institute of Innovation, Noida.",
+    meta: ["31 October 2026", "Noida"],
   },
   {
     tag: "National-level finalist",
